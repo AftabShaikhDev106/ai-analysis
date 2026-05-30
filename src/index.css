@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-light: #fbfbfa;
+  --color-brand-gold: #b48a47;
+  --animate-spin-slow: spin 25s linear infinite;
+  --animate-spin-reverse: spin-reverse 15s linear infinite;
+  --animate-spin-fast: spin 7s linear infinite;
+  @keyframes spin-reverse {
+    from {
+      transform: rotate(360deg);
+    }
+    to {
+      transform: rotate(0deg);
+    }
+  }
+}
